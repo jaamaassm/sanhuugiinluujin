@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- GOOGLE_VERIFICATION_TAG_HERE -->
+<title>Санхүүгийн Луужин — Орлогоо ухаалгаар удирдах, цалин хуваарилах зөвлөх</title>
+<meta name="description" content="Сарын цалин, орлогоо зөв хуваарилж, хуримтлал үүсгэх үнэгүй санхүүгийн оношилгоо, 50/30/20 тооцоолуур болон видео заавар.">
+<meta name="keywords" content="хувийн санхүү, цалин хуваарилах, 50 30 20 дүрэм, хуримтлал үүсгэх, санхүүгийн зөвлөгөө, төсөв хөтлөх, монгол">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#10302f">
+<meta name="twitter:card" content="summary">
+<!-- Сайтаа байршуулсны дараа доорх хоёр мөрийн тайлбарыг авч, өөрийн домэйнээр солино уу:
+<link rel="canonical" href="https://ТАНЫ-ДОМЭЙН/">
+<meta property="og:url" content="https://ТАНЫ-ДОМЭЙН/"> -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧭</text></svg>">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Санхүүгийн Луужин","inLanguage":"mn","applicationCategory":"FinanceApplication","operatingSystem":"Web","description":"Сарын цалин, орлогоо зөв хуваарилж, хуримтлал үүсгэх үнэгүй санхүүгийн оношилгоо ба 50/30/20 тооцоолуур.","offers":{"@type":"Offer","price":"0","priceCurrency":"MNT"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"50/30/20 дүрэм гэж юу вэ?","acceptedAnswer":{"@type":"Answer","text":"Цэвэр орлогын 50%-ийг зайлшгүй хэрэгцээнд, 30%-ийг хүслэнд, 20%-ийг хуримтлал болон өр төлбөрт зориулах төсвийн дүрэм."}},{"@type":"Question","name":"Нөөц мөнгө хэдэн сарынх байх ёстой вэ?","acceptedAnswer":{"@type":"Answer","text":"Ерөнхийдөө 3–6 сарын хэрэглээг хангах хэмжээний нөөц зөвлөдөг."}}]}]}</script>
+<meta property="og:title" content="Санхүүгийн Луужин — Орлогоо ухаалгаар удирдах зөвлөх">
+<meta property="og:description" content="Үнэгүй санхүүгийн оношилгоо, 50/30/20 тооцоолуур болон видео заавар.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="mn_MN">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&amp;subset=cyrillic&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.383.0"></script>
+<style>
+:root{--ink:#10302f;--paper:#f6f8f5;--brass:#c58a1b;--mist:#e3ece8;--card:#fff}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font-family:Inter,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3,.hd{font-family:Montserrat,sans-serif}
+.glass{background:rgba(246,248,245,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--mist)}
+.btn{background:var(--ink);color:#fff;padding:.9rem 1.5rem;border-radius:.75rem;font-weight:600;transition:.2s}
+.btn:hover{background:#1b4745}
+.btn2{border:2px solid var(--ink);padding:.8rem 1.5rem;border-radius:.75rem;font-weight:600}
+.opt{display:block;width:100%;text-align:left;background:var(--card);border:2px solid var(--mist);border-radius:1rem;padding:1rem 1.1rem;min-height:3.5rem;transition:.15s}
+.opt:hover{border-color:var(--brass)}
+.opt.sel{border-color:var(--ink);background:#eaf3ef}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero{position:relative;overflow:hidden;background:radial-gradient(60rem 30rem at 85% -10%,rgba(197,138,27,.2),transparent 60%),radial-gradient(40rem 25rem at -10% 30%,rgba(16,48,47,.1),transparent 60%)}
+.hero-deco{position:absolute;right:-70px;top:30px;width:360px;opacity:.13;pointer-events:none}
+.hl{background:linear-gradient(transparent 62%,rgba(197,138,27,.38) 0)}
+main h2{position:relative;padding-bottom:.7rem}
+main h2::after{content:"";position:absolute;left:0;bottom:0;width:52px;height:4px;border-radius:4px;background:var(--brass)}
+.btn{background:linear-gradient(135deg,#10302f,#256a63);box-shadow:0 10px 20px -10px rgba(16,48,47,.6)}
+.btn:hover{transform:translateY(-2px)}
+.btn2{transition:.2s}.btn2:hover{background:var(--ink);color:#fff}
+.bg-white.rounded-2xl{box-shadow:0 8px 24px -14px rgba(16,48,47,.35);transition:.25s}
+.bg-white.rounded-2xl:hover{transform:translateY(-3px)}
+#quiz,#result,#game{box-shadow:0 24px 48px -28px rgba(16,48,47,.45)}
+footer{background:linear-gradient(135deg,#10302f,#0b2120)!important}
+.hc .hero{background:#000}.hc .hero-deco{display:none}
+.hc .bg-white,.hc #quiz,.hc #result,.hc #game,.hc .btn{box-shadow:none!important}
+.hc .btn{background:#ffd400!important;color:#000}.hc footer{background:#000!important}
+.hc .hl{background:none;text-decoration:underline;text-decoration-color:#ffd400}
+.compass3d{position:absolute;right:3%;top:50%;margin-top:-130px;width:260px;height:260px;perspective:900px;animation:floaty 6s ease-in-out infinite;pointer-events:none}
+.c-stage{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(18deg) rotateY(-16deg);transition:transform .15s ease-out}
+.c-layer{position:absolute;inset:0;border-radius:50%}
+.c-base{background:radial-gradient(circle at 35% 30%,#2a6b64,#10302f 70%);box-shadow:0 40px 60px -20px rgba(16,48,47,.6),inset 0 -12px 24px rgba(0,0,0,.35)}
+.c-ring{inset:14px;border:6px solid #c58a1b;box-shadow:inset 0 0 12px rgba(0,0,0,.4),0 0 16px rgba(197,138,27,.5);transform:translateZ(18px)}
+.c-dash{inset:36px;border:3px dashed rgba(255,255,255,.55);animation:spin 40s linear infinite}
+.c-needle{position:absolute;left:40px;top:40px;width:calc(100% - 80px);height:calc(100% - 80px);transform:translateZ(60px);animation:swing 6s ease-in-out infinite;filter:drop-shadow(0 14px 10px rgba(0,0,0,.45))}
+.c-n{position:absolute;top:20px;left:50%;transform:translate(-50%,0) translateZ(40px);color:#fff;font:700 18px Montserrat,sans-serif}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes spin{from{transform:translateZ(30px) rotate(0)}to{transform:translateZ(30px) rotate(360deg)}}
+@keyframes swing{0%,100%{transform:translateZ(60px) rotate(-14deg)}50%{transform:translateZ(60px) rotate(14deg)}}
+@media(min-width:1024px){.hero h1,.hero p.max-w-2xl{max-width:36rem}}
+.btn{box-shadow:0 5px 0 #0a1f1e,0 14px 20px -8px rgba(16,48,47,.55);position:relative;top:0}
+.btn:hover{transform:none;filter:brightness(1.12)}
+.btn:active{top:4px;box-shadow:0 1px 0 #0a1f1e}
+.opt{box-shadow:0 3px 0 var(--mist)}
+.opt:hover{transform:translateY(-2px);box-shadow:0 8px 0 -2px var(--mist),0 12px 18px -10px rgba(16,48,47,.4)}
+.opt.sel{box-shadow:0 3px 0 var(--ink)}
+#bar{background:linear-gradient(90deg,#c58a1b,#e8b04a);box-shadow:0 0 10px rgba(197,138,27,.6)}
+@media(prefers-reduced-motion:reduce){.compass3d,.c-dash,.c-needle{animation:none}}
+.hc .compass3d{display:none}.hc .opt,.hc .opt:hover{box-shadow:none}
+html.hc{--ink:#fff;--paper:#000;--mist:#1a1a1a;--card:#000;--brass:#ffd400}
+.hc *{border-color:#fff}
+.hc .bg-white,.hc .glass,.hc footer,.hc input,.hc details{background:#000!important;color:#fff}
+.hc .btn{background:#ffd400;color:#000}
+.hc .btn2,.hc #hcBtn{border-color:#fff;color:#fff}
+.hc .opt{border-color:#fff}
+.hc .opt.sel{background:#222;border-color:#ffd400}
+.hc a{text-decoration:underline}
+.hc .bg-\[var\(--ink\)\]{background:#000!important;border:2px solid #fff}
+</style>
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:p-3 focus:rounded text-black">Үндсэн агуулга руу шилжих</a>
+<header class="glass fixed top-0 inset-x-0 z-50">
+<nav class="max-w-5xl mx-auto flex items-center justify-between px-4 h-16" aria-label="Үндсэн цэс">
+<a href="#home" class="hd font-extrabold text-lg flex items-center gap-2"><i data-lucide="compass" class="text-[var(--brass)]"></i>Санхүүгийн Луужин</a>
+<div class="hidden lg:flex gap-3 text-sm font-medium">
+<a href="#home">Нүүр</a><a href="#survey">Оношилгоо</a><a href="#calc">Тооцоолуур</a><a href="#game">Тоглоом</a><a href="#stories">Түүх</a><a href="#guide">Заавар</a><a href="#access">Хүртээмж</a><a href="#faq">Асуулт</a>
+</div>
+<div class="flex items-center gap-1"><button id="hcBtn" class="p-2 rounded-lg border-2 border-[var(--ink)]" aria-pressed="false" aria-label="Өндөр ялгаралтай хар горим асаах эсвэл унтраах"><i data-lucide="contrast"></i></button><button id="menuBtn" class="lg:hidden p-2" aria-label="Цэс нээх"><i data-lucide="menu"></i></button></div>
+</nav>
+<div id="mobMenu" class="hidden lg:hidden px-4 pb-4 flex-col gap-3 text-sm font-medium">
+<a href="#home">Нүүр</a><a href="#survey">Оношилгоо</a><a href="#calc">Тооцоолуур</a><a href="#game">Тоглоом</a><a href="#stories">Түүх</a><a href="#guide">Заавар</a><a href="#access">Хүртээмж</a><a href="#faq">Асуулт</a>
+</div>
+</header>
+
+<noscript><p style="padding:5rem 1rem 0;text-align:center">Энэ сайтыг ашиглахын тулд хөтчийнхөө JavaScript-ийг идэвхжүүлнэ үү.</p></noscript>
+<main id="main" class="pt-16">
+<section id="home" class="hero">
+<div class="compass3d hidden lg:block" aria-hidden="true"><div class="c-stage">
+<div class="c-layer c-base"></div><div class="c-layer c-ring"></div><div class="c-layer c-dash"></div>
+<svg class="c-needle" viewBox="0 0 200 200"><path d="M100 14l17 86-17 86-17-86z" fill="#c58a1b"/><path d="M100 14l17 86H83z" fill="#e8b04a"/><circle cx="100" cy="100" r="9" fill="#10302f"/></svg>
+<span class="c-n">N</span></div></div>
+<div class="max-w-5xl mx-auto px-4 py-16 md:py-24 relative">
+<h1 class="text-3xl md:text-5xl font-extrabold leading-tight max-w-3xl">Орлогоо ухаалгаар удирдаж, <span class="hl">санхүүгийн эрх чөлөөнд</span> хүрэх эхний алхам</h1>
+<p class="mt-5 text-lg max-w-2xl leading-relaxed opacity-80">Сарын цалин, орлогоо хэрхэн зөв хуваарилж, хуримтлал үүсгэхээ мэдэхгүй байна уу? Ердөө 2 минутын судалгаанд хариулж, өөрийн санхүүгийн эрүүл мэндийг оношлуулан, хувьчилсан зөвлөгөө аваарай.</p>
+<div class="mt-8 flex flex-wrap gap-3">
+<a href="#survey" class="btn">Санхүүгийн оношилгоо эхлүүлэх</a>
+<a href="#guide" class="btn2">Хэрхэн ашиглах вэ?</a>
+</div>
+<div class="mt-12 grid sm:grid-cols-3 gap-4">
+<div class="bg-white rounded-2xl p-5 border border-[var(--mist)]"><div class="hd text-3xl font-extrabold">2 Минут</div><p class="text-sm opacity-70 mt-1">Хурдан оношилгоо</p></div>
+<div class="bg-white rounded-2xl p-5 border border-[var(--mist)]"><div class="hd text-3xl font-extrabold">50/30/20</div><p class="text-sm opacity-70 mt-1">Ухаалаг хуваарилалт</p></div>
+<div class="bg-white rounded-2xl p-5 border border-[var(--mist)]"><div class="hd text-3xl font-extrabold">100% Үнэгүй</div><p class="text-sm opacity-70 mt-1">Нээлттэй зөвлөх</p></div>
+</div>
+</div>
+</section>
+
+<section id="survey" class="bg-[var(--mist)] py-16">
+<div class="max-w-2xl mx-auto px-4">
+<h2 class="text-2xl md:text-3xl font-extrabold">Санхүүгийн оношилгоо</h2>
+<p class="opacity-70 mt-2 mb-6">7 асуултад өөрт хамгийн ойр хариултыг сонгоно уу.</p>
+<div id="quiz" class="bg-[var(--paper)] rounded-3xl p-5 md:p-8">
+<div class="flex justify-between text-sm font-medium mb-2"><span id="stepTxt"></span><span id="pctTxt"></span></div>
+<div class="h-2 bg-[var(--mist)] rounded-full overflow-hidden" role="progressbar" aria-label="Явц"><div id="bar" class="h-full bg-[var(--brass)] transition-all" style="width:0"></div></div>
+<h3 id="qTxt" aria-live="polite" class="text-lg md:text-xl font-bold mt-6 mb-4">Асуулт ачаалж байна…</h3>
+<div id="opts" class="grid gap-3"></div>
+<div class="flex justify-between mt-6">
+<button id="back" class="btn2">Буцах</button>
+<button id="next" class="btn disabled:opacity-40" disabled>Дараах</button>
+</div>
+</div>
+<div id="result" class="hidden bg-[var(--paper)] rounded-3xl p-5 md:p-8">
+<p class="text-sm font-medium opacity-70">Таны оноо</p>
+<div class="hd text-5xl font-extrabold"><span id="score"></span><span class="text-xl opacity-50"> / 21</span></div>
+<h3 id="tier" class="text-xl font-bold mt-3"></h3>
+<p id="tierTxt" class="mt-2 leading-relaxed opacity-80"></p>
+<h4 class="font-bold mt-6 mb-2">Таны хувийн үйл ажиллагааны төлөвлөгөө</h4>
+<ul id="plan" class="grid gap-2 text-sm"></ul>
+<div id="cloud" class="hidden mt-6 border-t border-[var(--mist)] pt-5"></div>
+<button id="retry" class="btn mt-6">Дахин оношлуулах</button>
+</div>
+</div>
+</section>
+
+<section id="calc" class="max-w-2xl mx-auto px-4 py-16">
+<h2 class="text-2xl md:text-3xl font-extrabold">50/30/20 тооцоолуур</h2>
+<p class="opacity-70 mt-2 mb-6">Сарын цалингаа оруулж, хуваарилалтын санал болгосон дүнг харна уу.</p>
+<label for="inc" class="block text-sm font-medium mb-1">Сарын цэвэр орлого (₮)</label>
+<input id="inc" type="number" min="0" inputmode="numeric" placeholder="Жишээ нь: 2500000" class="w-full border-2 border-[var(--mist)] rounded-xl p-3 bg-white">
+<div class="grid sm:grid-cols-3 gap-3 mt-5">
+<div class="bg-white rounded-2xl p-4 border border-[var(--mist)]"><p class="text-sm font-semibold">Зайлшгүй хэрэгцээ (50%)</p><p class="text-xs opacity-60">Түрээс, хоол, зам, төлбөр</p><p id="c50" class="hd text-xl font-bold mt-2">0 ₮</p></div>
+<div class="bg-white rounded-2xl p-4 border border-[var(--mist)]"><p class="text-sm font-semibold">Хүсэл, чөлөөт зарлага (30%)</p><p class="text-xs opacity-60">Зугаа цэнгэл, хувцас</p><p id="c30" class="hd text-xl font-bold mt-2">0 ₮</p></div>
+<div class="bg-white rounded-2xl p-4 border border-[var(--brass)]"><p class="text-sm font-semibold">Хуримтлал, өр төлбөр (20%)</p><p class="text-xs opacity-60">Нөөц, хөрөнгө оруулалт</p><p id="c20" class="hd text-xl font-bold mt-2">0 ₮</p></div>
+</div>
+<p id="yr" class="mt-4 text-sm opacity-70"></p>
+</section>
+
+<section id="game" class="bg-[var(--mist)] py-16">
+<div class="max-w-2xl mx-auto px-4">
+<h2 class="text-2xl md:text-3xl font-extrabold">Төсвийн тоглоом</h2>
+<p class="opacity-70 mt-2 mb-6">6 сарын турш шийдвэр гарга. Хуримтлал болон сэтгэл ханамжаа тэнцвэртэй байлгахыг хичээ.</p>
+<div id="gbox" class="bg-[var(--paper)] rounded-3xl p-5 md:p-8" aria-live="polite"></div>
+</div>
+</section>
+
+<section id="stories" class="max-w-5xl mx-auto px-4 py-16">
+<h2 class="text-2xl md:text-3xl font-extrabold">Түүхээс сурцгаая</h2>
+<p class="text-sm opacity-70 mt-2 mb-6">Анхааруулга: Доорх түүхүүд нь боловсролын зорилгоор зохиосон жишээ бөгөөд бодит хүмүүсийг заагаагүй болно.</p>
+<div class="grid md:grid-cols-3 gap-4">
+<article class="bg-white rounded-2xl p-5 border border-[var(--mist)]"><h3 class="font-bold">Болдын түүх</h3><p class="mt-2 text-sm leading-relaxed opacity-80">Цалин орсон өдрөөсөө л хэрэглээгээ эхэлдэг Болд сарын сүүлээр мөнгөгүй үлддэг байв. Тэрээр цалингийн өдөр 15%-ийг автоматаар хуримтлалд шилжүүлдэг болжээ.</p><p class="mt-3 text-sm font-semibold">Сургамж: Эхлээд өөрийгөө төлөө.</p></article>
+<article class="bg-white rounded-2xl p-5 border border-[var(--mist)]"><h3 class="font-bold">Сарангийн түүх</h3><p class="mt-2 text-sm leading-relaxed opacity-80">Нөөцгүй байхдаа гэнэтийн эмчилгээний зардалд өндөр хүүтэй зээл авчээ. Дараа нь жижиг дүнгээр нөөцийн сан үүсгэж, зээлээ эрт хаасан.</p><p class="mt-3 text-sm font-semibold">Сургамж: Нөөц сан бол хамгаалалт.</p></article>
+<article class="bg-white rounded-2xl p-5 border border-[var(--mist)]"><h3 class="font-bold">Батын түүх</h3><p class="mt-2 text-sm leading-relaxed opacity-80">Цалингийн талаас илүү нь зээл, лизингэнд явдгийг Бат анзаарав. Тэрээр хамгийн өндөр хүүтэй зээлээсээ эхлэн хааж, шинэ зээл авахаа түр зогсоожээ.</p><p class="mt-3 text-sm font-semibold">Сургамж: Өндөр хүүтэйгээс нь эхэл.</p></article>
+</div>
+</section>
+
+<section id="guide" class="bg-[var(--mist)] py-16">
+<div class="max-w-3xl mx-auto px-4">
+<h2 class="text-2xl md:text-3xl font-extrabold">Хэрхэн ашиглах вэ?</h2>
+<ol class="mt-4 grid gap-2 list-decimal pl-5 leading-relaxed">
+<li>Оношилгооны 7 асуултад үнэн зөв хариулна.</li>
+<li>Оноо болон хувийн төлөвлөгөөгөө уншина.</li>
+<li>Тооцоолуураар цалингаа 50/30/20 дүрмээр хуваана.</li>
+<li>Сар бүр дахин оношилж, ахицаа хэмжинэ.</li>
+</ol>
+<!-- YOUTUBE: доорх хэсгийг өөрийн видеоны iframe-ээр солино уу. Жишээ:
+<iframe class="w-full aspect-video rounded-2xl" src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Заавар видео" allowfullscreen loading="lazy"></iframe> -->
+<iframe class="mt-6 w-full aspect-video rounded-2xl" src="https://www.youtube.com/embed/VqWpRaGze0g" title="Санхүүгийн Луужин заавар видео" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+<p class="mt-3 text-sm"><a class="underline font-medium" href="https://youtu.be/VqWpRaGze0g" target="_blank" rel="noopener">Видео харагдахгүй бол YouTube дээр үзэх</a></p>
+</div>
+</section>
+
+<section id="access" class="bg-white py-16 border-t border-[var(--mist)]">
+<div class="max-w-3xl mx-auto px-4">
+<h2 class="text-2xl md:text-3xl font-extrabold">Хүртээмжтэй хэрэглэх заавар</h2>
+<p class="opacity-70 mt-2">Хараа сул болон хөгжлийн бэрхшээлтэй хэрэглэгчдэд зориулсан тохиргоо.</p>
+<div class="flex flex-wrap gap-3 mt-5">
+<button id="hc2" class="btn">Хар горим (өндөр ялгарал)</button>
+<button id="fp" class="btn2" aria-label="Үсгийг томруулах">A+</button>
+<button id="fm" class="btn2" aria-label="Үсгийг жижигрүүлэх">A−</button>
+<button id="fr" class="btn2">Анхны байдал</button>
+</div>
+<ul class="mt-6 grid gap-2 list-disc pl-5 leading-relaxed">
+<li><b>Хар горим:</b> хар дэвсгэр дээр цагаан, шар өнгийн тод үсэг харагдана. Дээд талын контраст товчоор хэдийд ч асаана.</li>
+<li><b>Үсгийн хэмжээ:</b> A+ ба A− товчоор 90%–150% хооронд тохируулна.</li>
+<li><b>Гарын товчлол:</b> Tab – дараагийн хэсэг, Shift+Tab – өмнөх хэсэг, Enter эсвэл Space – сонгох.</li>
+<li><b>Дэлгэц уншигч:</b> NVDA, VoiceOver, TalkBack-тэй ажиллахаар бүх товч, цэсийг нэрлэсэн.</li>
+<li><b>Хөдөлгөөн:</b> төхөөрөмж дээр "хөдөлгөөн багасгах" тохиргоо асаалттай бол анимацийг унтраана.</li>
+</ul>
+</div>
+</section>
+
+<section id="faq" class="max-w-3xl mx-auto px-4 py-16">
+<h2 class="text-2xl md:text-3xl font-extrabold mb-4">Түгээмэл асуулт</h2>
+<details class="bg-white rounded-xl p-4 mb-3 border border-[var(--mist)]"><summary class="font-semibold cursor-pointer">50/30/20 дүрэм гэж юу вэ?</summary><p class="mt-2 opacity-80">Цэвэр орлогын 50%-ийг зайлшгүй хэрэгцээнд, 30%-ийг хүслэнд, 20%-ийг хуримтлал болон өр төлбөрт зориулах энгийн төсвийн дүрэм юм.</p></details>
+<details class="bg-white rounded-xl p-4 mb-3 border border-[var(--mist)]"><summary class="font-semibold cursor-pointer">Миний мэдээлэл хадгалагдах уу?</summary><p class="mt-2 opacity-80">Нэвтрээгүй бол үгүй: хариулт таны хөтөч дээр л боловсруулагдана. Хэрэв Gmail-ээр нэвтэрч хадгалахыг сонговол зөвхөн таны оноо таны хаягтай холбогдож хадгалагдана. Утасны дугаар шаардахгүй.</p></details>
+<details class="bg-white rounded-xl p-4 mb-3 border border-[var(--mist)]"><summary class="font-semibold cursor-pointer">Нөөц мөнгө хэдэн сарынх байх ёстой вэ?</summary><p class="mt-2 opacity-80">Ерөнхийдөө 3–6 сарын хэрэглээг хангах хэмжээний нөөц зөвлөдөг.</p></details>
+<details class="bg-white rounded-xl p-4 border border-[var(--mist)]"><summary class="font-semibold cursor-pointer">Энэ нь мэргэжлийн зөвлөгөө мөн үү?</summary><p class="mt-2 opacity-80">Үгүй. Энэ нь боловсролын зорилготой ерөнхий зөвлөмж тул чухал шийдвэрийн өмнө мэргэжлийн санхүүгийн зөвлөхтэй уулзаарай.</p></details>
+</section>
+</main>
+
+<footer class="bg-[var(--ink)] text-white py-10 text-sm">
+<div class="max-w-5xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+<div>
+<p class="hd font-bold text-base flex items-center gap-2"><i data-lucide="compass" class="text-[var(--brass)]"></i>Санхүүгийн Луужин</p>
+<p class="opacity-70 mt-2 leading-relaxed">Иргэдийн санхүүгийн боловсролд зориулсан нээлттэй платформ.</p>
+</div>
+<div>
+<p class="font-semibold mb-2">Бүтээгч</p>
+<p class="opacity-80">Piroshki</p>
+<
